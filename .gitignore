@@ -1,0 +1,9 @@
+# Ignore simulation outputs
+*.vcd
+sim/
+a.out
+pqc_sim
+
+# Ignore Python cache and local OS files
+__pycache__/
+.DS_Store
